@@ -25,7 +25,7 @@ When I'm not working with data, I enjoy singing. I love the "aha!" moment when d
 ## 🔭 What I'm Currently Working On 
 
 - **Project A:** Building a Customer segementation in SQL.  
-- **Project B:** Creating an interactive Sales dashboard in Power BI.]
+- **Project B:** Creating an interactive Sales dashboard in Power BI.
 
 ## 🌱 Currently Learning 
 
