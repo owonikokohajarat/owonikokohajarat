@@ -20,7 +20,7 @@ I enjoy transforming numbers into stories that guide better decisions.
 When I'm not working with data, I enjoy singing. I love the "aha!" moment when data reveals something new and useful.
 
 <!-- 🌐 Replace "your-username" with your actual GitHub username -->
-### [🏆 Check Out My Full Portfolio Website](https://your-owonikokohajarat.github.io/)
+### [🏆 Check Out My Full Portfolio Website](https://owonikokohajarat.github.io/)
       
 ## 🔭 What I'm Currently Working On 
 
